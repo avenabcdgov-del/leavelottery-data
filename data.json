@@ -1,14 +1,6 @@
 {
  "cfg": {},
- "people": [
-  {
-   "name": "Testing",
-   "appts": [
-    "Head of ASA | ASA"
-   ],
-   "extras": []
-  }
- ],
+ "people": [],
  "history": [],
  "log": [
   {
@@ -48,6 +40,14 @@
    "who": "Henry Scott",
    "act": "Remove person",
    "before": "[{\"name\":\"Charlie Scott\",\"appts\":[\"Head of ASA | ASA\",\"Head of ASA | ASA\",\"Head of ASA | ASA\"],\"extras\":[]}]",
+   "after": "[]",
+   "reason": "Removed from the wheel"
+  },
+  {
+   "at": "12/22/2026, 5:05:36 PM",
+   "who": "Henry Scott",
+   "act": "Remove person",
+   "before": "[{\"name\":\"Testing\",\"appts\":[\"Head of ASA | ASA\"],\"extras\":[]}]",
    "after": "[]",
    "reason": "Removed from the wheel"
   }
