@@ -4,6 +4,7 @@
   {
    "name": "Charlie Scott",
    "appts": [
+    "Head of ASA | ASA",
     "Head of ASA | ASA"
    ],
    "extras": []
@@ -17,6 +18,14 @@
    "act": "Add person or position",
    "before": "[]",
    "after": "[{\"name\":\"Charlie Scott\",\"appts\":[\"Head of ASA | ASA\"],\"extras\":[]}]",
+   "reason": "Data entry"
+  },
+  {
+   "at": "12/22/2026, 4:40:54 PM",
+   "who": "Staff entry",
+   "act": "Add person or position",
+   "before": "[{\"name\":\"Charlie Scott\",\"appts\":[\"Head of ASA | ASA\"],\"extras\":[]}]",
+   "after": "[{\"name\":\"Charlie Scott\",\"appts\":[\"Head of ASA | ASA\",\"Head of ASA | ASA\"],\"extras\":[]}]",
    "reason": "Data entry"
   }
  ],
