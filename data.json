@@ -1,5 +1,9 @@
 {
- "cfg": {},
+ "cfg": {
+  "draw": "2030-10-05T12:00",
+  "open": "2025-10-05T12:00",
+  "close": "2030-04-05T12:00"
+ },
  "people": [],
  "history": [],
  "log": [
@@ -50,6 +54,14 @@
    "before": "[{\"name\":\"Testing\",\"appts\":[\"Head of ASA | ASA\"],\"extras\":[]}]",
    "after": "[]",
    "reason": "Removed from the wheel"
+  },
+  {
+   "at": "12/22/2026, 5:26:12 PM",
+   "who": "president_henry",
+   "act": "Dates",
+   "before": "{}",
+   "after": "{\"draw\":\"2030-10-05T12:00\",\"open\":\"2025-10-05T12:00\",\"close\":\"2030-04-05T12:00\"}",
+   "reason": "adding the first information"
   }
  ],
  "locked": false,
