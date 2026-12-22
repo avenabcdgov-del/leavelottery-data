@@ -1,0 +1,25 @@
+{
+ "cfg": {},
+ "people": [
+  {
+   "name": "Charlie Scott",
+   "appts": [
+    "Head of ASA | ASA"
+   ],
+   "extras": []
+  }
+ ],
+ "history": [],
+ "log": [
+  {
+   "at": "12/22/2026, 4:40:48 PM",
+   "who": "Staff entry",
+   "act": "Add person or position",
+   "before": "[]",
+   "after": "[{\"name\":\"Charlie Scott\",\"appts\":[\"Head of ASA | ASA\"],\"extras\":[]}]",
+   "reason": "Data entry"
+  }
+ ],
+ "locked": false,
+ "code": null
+}
