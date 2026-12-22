@@ -32,6 +32,33 @@
     }
    ],
    "id": "1113"
+  },
+  {
+   "name": "Alex Long",
+   "appts": [
+    "Department Head | ANDED"
+   ],
+   "extras": [
+    {
+     "what": "Departmental Executive Authority",
+     "cat": 4,
+     "cls": "Departmental Executive Authority",
+     "status": "approved"
+    },
+    {
+     "what": "Regular National Service Responsibility",
+     "cat": 5,
+     "cls": "Regular National Service Responsibility",
+     "status": "approved"
+    },
+    {
+     "what": "Official Special National Responsibility",
+     "cat": 6,
+     "cls": "Official Special National Responsibility",
+     "status": "approved"
+    }
+   ],
+   "id": "1114"
   }
  ],
  "history": [],
@@ -99,6 +126,14 @@
    "before": "[]",
    "after": "[{\"name\":\"Charlie Scott\",\"appts\":[\"Head of ASA\",\"Department Head | ASA\"],\"extras\":[{\"what\":\"Deputy Executive Authority\",\"cat\":4,\"cls\":\"Deputy Executive Authority\",\"status\":\"approved\"},{\"what\":\"Senior National Service Responsibility\",\"cat\":5,\"cls\":\"Senior National Service Responsibility\",\"status\":\"approved\"},{\"what\":\"Major Special National Responsibility\",\"cat\":6,\"cls\":\"Major Special National Responsibility\",\"status\":\"approved\"}],\"id\":\"1113\"}]",
    "reason": "Data entry"
+  },
+  {
+   "at": "12/22/2026, 5:30:10 PM",
+   "who": "president_henry",
+   "act": "Save person",
+   "before": "[]",
+   "after": "[{\"name\":\"Alex Long\",\"appts\":[\"Department Head | ANDED\"],\"extras\":[{\"what\":\"Departmental Executive Authority\",\"cat\":4,\"cls\":\"Departmental Executive Authority\",\"status\":\"approved\"},{\"what\":\"Regular National Service Responsibility\",\"cat\":5,\"cls\":\"Regular National Service Responsibility\",\"status\":\"approved\"},{\"what\":\"Official Special National Responsibility\",\"cat\":6,\"cls\":\"Official Special National Responsibility\",\"status\":\"approved\"}],\"id\":\"1114\"}]",
+   "reason": "Data entry"
   }
  ],
  "locked": false,
@@ -112,6 +147,15 @@
    "at": "12/22/2026, 5:28:22 PM",
    "score": 51,
    "positions": "Head of ASA, Department Head | ASA, Deputy Executive Authority, Senior National Service Responsibility, Major Special National Responsibility"
+  },
+  {
+   "no": "AVL-MXZ7WD25",
+   "name": "Alex Long",
+   "id": "1114",
+   "by": "president_henry",
+   "at": "12/22/2026, 5:30:10 PM",
+   "score": 33,
+   "positions": "Department Head | ANDED, Departmental Executive Authority, Regular National Service Responsibility, Official Special National Responsibility"
   }
  ]
 }
