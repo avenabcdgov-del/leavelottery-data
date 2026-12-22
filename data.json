@@ -4,7 +4,36 @@
   "open": "2025-10-05T12:00",
   "close": "2030-04-05T12:00"
  },
- "people": [],
+ "people": [
+  {
+   "name": "Charlie Scott",
+   "appts": [
+    "Head of ASA",
+    "Department Head | ASA"
+   ],
+   "extras": [
+    {
+     "what": "Deputy Executive Authority",
+     "cat": 4,
+     "cls": "Deputy Executive Authority",
+     "status": "approved"
+    },
+    {
+     "what": "Senior National Service Responsibility",
+     "cat": 5,
+     "cls": "Senior National Service Responsibility",
+     "status": "approved"
+    },
+    {
+     "what": "Major Special National Responsibility",
+     "cat": 6,
+     "cls": "Major Special National Responsibility",
+     "status": "approved"
+    }
+   ],
+   "id": "1113"
+  }
+ ],
  "history": [],
  "log": [
   {
@@ -62,8 +91,27 @@
    "before": "{}",
    "after": "{\"draw\":\"2030-10-05T12:00\",\"open\":\"2025-10-05T12:00\",\"close\":\"2030-04-05T12:00\"}",
    "reason": "adding the first information"
+  },
+  {
+   "at": "12/22/2026, 5:28:22 PM",
+   "who": "president_henry",
+   "act": "Save person",
+   "before": "[]",
+   "after": "[{\"name\":\"Charlie Scott\",\"appts\":[\"Head of ASA\",\"Department Head | ASA\"],\"extras\":[{\"what\":\"Deputy Executive Authority\",\"cat\":4,\"cls\":\"Deputy Executive Authority\",\"status\":\"approved\"},{\"what\":\"Senior National Service Responsibility\",\"cat\":5,\"cls\":\"Senior National Service Responsibility\",\"status\":\"approved\"},{\"what\":\"Major Special National Responsibility\",\"cat\":6,\"cls\":\"Major Special National Responsibility\",\"status\":\"approved\"}],\"id\":\"1113\"}]",
+   "reason": "Data entry"
   }
  ],
  "locked": false,
- "code": "600b4852967ca6de2930f74fe51e5bf1d5383c4b927f15e5469624272101f6c2"
+ "code": "600b4852967ca6de2930f74fe51e5bf1d5383c4b927f15e5469624272101f6c2",
+ "receipts": [
+  {
+   "no": "AVL-MXZ7U1AV",
+   "name": "Charlie Scott",
+   "id": "1113",
+   "by": "president_henry",
+   "at": "12/22/2026, 5:28:22 PM",
+   "score": 51,
+   "positions": "Head of ASA, Department Head | ASA, Deputy Executive Authority, Senior National Service Responsibility, Major Special National Responsibility"
+  }
+ ]
 }
