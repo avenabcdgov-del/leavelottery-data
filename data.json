@@ -2,15 +2,6 @@
  "cfg": {},
  "people": [
   {
-   "name": "Charlie Scott",
-   "appts": [
-    "Head of ASA | ASA",
-    "Head of ASA | ASA",
-    "Head of ASA | ASA"
-   ],
-   "extras": []
-  },
-  {
    "name": "Testing",
    "appts": [
     "Head of ASA | ASA"
@@ -51,6 +42,14 @@
    "before": "[]",
    "after": "[{\"name\":\"Testing\",\"appts\":[\"Head of ASA | ASA\"],\"extras\":[]}]",
    "reason": "Data entry"
+  },
+  {
+   "at": "12/22/2026, 5:05:31 PM",
+   "who": "Henry Scott",
+   "act": "Remove person",
+   "before": "[{\"name\":\"Charlie Scott\",\"appts\":[\"Head of ASA | ASA\",\"Head of ASA | ASA\",\"Head of ASA | ASA\"],\"extras\":[]}]",
+   "after": "[]",
+   "reason": "Removed from the wheel"
   }
  ],
  "locked": false,
