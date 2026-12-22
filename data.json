@@ -9,6 +9,13 @@
     "Head of ASA | ASA"
    ],
    "extras": []
+  },
+  {
+   "name": "Testing",
+   "appts": [
+    "Head of ASA | ASA"
+   ],
+   "extras": []
   }
  ],
  "history": [],
@@ -35,6 +42,14 @@
    "act": "Add person or position",
    "before": "[{\"name\":\"Charlie Scott\",\"appts\":[\"Head of ASA | ASA\",\"Head of ASA | ASA\"],\"extras\":[]}]",
    "after": "[{\"name\":\"Charlie Scott\",\"appts\":[\"Head of ASA | ASA\",\"Head of ASA | ASA\",\"Head of ASA | ASA\"],\"extras\":[]}]",
+   "reason": "Data entry"
+  },
+  {
+   "at": "12/22/2026, 4:41:08 PM",
+   "who": "Staff entry",
+   "act": "Add person or position",
+   "before": "[]",
+   "after": "[{\"name\":\"Testing\",\"appts\":[\"Head of ASA | ASA\"],\"extras\":[]}]",
    "reason": "Data entry"
   }
  ],
