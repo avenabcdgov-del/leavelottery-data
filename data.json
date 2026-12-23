@@ -163,6 +163,14 @@
    "before": "[]",
    "after": "[{\"name\":\"Tucker Scott\",\"appts\":[\"Army Captain\"],\"extras\":[{\"what\":\"Minor National Service Responsibility\",\"cat\":5,\"cls\":\"Minor National Service Responsibility\",\"status\":\"approved\"},{\"what\":\"Minor Special National Responsibility\",\"cat\":6,\"cls\":\"Minor Special National Responsibility\",\"status\":\"approved\"}],\"id\":\"1116\"}]",
    "reason": "Data entry"
+  },
+  {
+   "at": "12/22/2026, 9:25:56 PM",
+   "who": "president_henry",
+   "act": "Past cycle count changed",
+   "before": "{}",
+   "after": "{\"1113\":1}",
+   "reason": "Entering data"
   }
  ],
  "locked": false,
@@ -195,5 +203,8 @@
    "score": 20,
    "positions": "Army Captain, Minor National Service Responsibility, Minor Special National Responsibility"
   }
- ]
+ ],
+ "adj": {
+  "1113": 1
+ }
 }
