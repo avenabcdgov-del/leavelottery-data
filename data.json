@@ -2,7 +2,13 @@
  "cfg": {
   "draw": "2030-10-05T12:00",
   "open": "2025-10-05T12:00",
-  "close": "2030-04-05T12:00"
+  "close": "2030-04-05T12:00",
+  "draft": {
+   "w1": "Henry Scott",
+   "w2": "Charlie Scott",
+   "w3": "",
+   "rec": "iPhone screen recording"
+  }
  },
  "people": [
   {
@@ -305,6 +311,14 @@
    "before": "[]",
    "after": "[]",
    "reason": "Entering data"
+  },
+  {
+   "at": "2026-12-23, 12:00:05 AM",
+   "who": "president_henry",
+   "act": "Drawing details",
+   "before": "{\"draw\":\"2030-10-05T12:00\",\"open\":\"2025-10-05T12:00\",\"close\":\"2030-04-05T12:00\"}",
+   "after": "{\"draw\":\"2030-10-05T12:00\",\"open\":\"2025-10-05T12:00\",\"close\":\"2030-04-05T12:00\",\"draft\":{\"w1\":\"Henry Scott\",\"w2\":\"Charlie Scott\",\"w3\":\"\",\"rec\":\"iPhone screen recording\"}}",
+   "reason": "Drawing day"
   }
  ],
  "locked": false,
