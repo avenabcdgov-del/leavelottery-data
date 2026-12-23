@@ -225,6 +225,14 @@
    "before": "{\"1113\":1,\"1116\":1}",
    "after": "{\"1113\":1,\"1114\":1,\"1116\":1}",
    "reason": "Entering data"
+  },
+  {
+   "at": "12/22/2026, 9:52:39 PM",
+   "who": "president_henry",
+   "act": "Saved odds for Emmet Dyker: 28.6% (cycle 1)",
+   "before": "[]",
+   "after": "[]",
+   "reason": "Old cycle records"
   }
  ],
  "locked": false,
@@ -262,5 +270,16 @@
   "1113": 1,
   "1114": 1,
   "1116": 1
+ },
+ "cycles": {
+  "1": {
+   "people": [
+    {
+     "name": "Emmet Dyker",
+     "odds": 28.6
+    }
+   ],
+   "note": ""
+  }
  }
 }
