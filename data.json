@@ -241,6 +241,14 @@
    "before": "[]",
    "after": "[]",
    "reason": "Old cycle records"
+  },
+  {
+   "at": "12/22/2026, 9:56:53 PM",
+   "who": "president_henry",
+   "act": "Saved odds for Emmet Dyker: Records lost (cycle 1)",
+   "before": "[]",
+   "after": "[]",
+   "reason": "Old cycle records"
   }
  ],
  "locked": false,
@@ -281,7 +289,12 @@
  },
  "cycles": {
   "1": {
-   "people": [],
+   "people": [
+    {
+     "name": "Emmet Dyker",
+     "odds": ""
+    }
+   ],
    "note": ""
   }
  }
