@@ -82,7 +82,21 @@
    "id": "1116"
   }
  ],
- "history": [],
+ "history": [
+  {
+   "manual": true,
+   "cycle": -1,
+   "by": "Entered by president_henry",
+   "pct": "",
+   "name": "Emmett Dyker",
+   "id": "1115",
+   "at": "October 1st 2025",
+   "decision": "Approved",
+   "void": "",
+   "edited": "Edited by president_henry",
+   "label": "1"
+  }
+ ],
  "log": [
   {
    "at": "12/22/2026, 4:40:48 PM",
@@ -170,6 +184,14 @@
    "act": "Past cycle count changed",
    "before": "{}",
    "after": "{\"1113\":1}",
+   "reason": "Entering data"
+  },
+  {
+   "at": "12/22/2026, 9:25:59 PM",
+   "who": "president_henry",
+   "act": "Past record saved",
+   "before": "[]",
+   "after": "[{\"manual\":true,\"cycle\":-1,\"by\":\"Entered by president_henry\",\"pct\":\"\",\"name\":\"Emmett Dyker\",\"id\":\"1115\",\"at\":\"October 1st 2025\",\"decision\":\"Approved\",\"void\":\"\",\"edited\":\"Edited by president_henry\",\"label\":\"1\"}]",
    "reason": "Entering data"
   }
  ],
