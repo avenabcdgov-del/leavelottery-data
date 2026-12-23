@@ -233,6 +233,14 @@
    "before": "[]",
    "after": "[]",
    "reason": "Old cycle records"
+  },
+  {
+   "at": "12/22/2026, 9:52:51 PM",
+   "who": "president_henry",
+   "act": "Removed Emmet Dyker from old records (cycle 1)",
+   "before": "[]",
+   "after": "[]",
+   "reason": "Old cycle records"
   }
  ],
  "locked": false,
@@ -273,12 +281,7 @@
  },
  "cycles": {
   "1": {
-   "people": [
-    {
-     "name": "Emmet Dyker",
-     "odds": 28.6
-    }
-   ],
+   "people": [],
    "note": ""
   }
  }
