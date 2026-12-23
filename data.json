@@ -82,21 +82,7 @@
    "id": "1116"
   }
  ],
- "history": [
-  {
-   "manual": true,
-   "cycle": -1,
-   "by": "Entered by president_henry",
-   "pct": "",
-   "name": "Emmett Dyker",
-   "id": "1115",
-   "at": "October 1st 2025",
-   "decision": "Approved",
-   "void": "",
-   "edited": "Edited by president_henry",
-   "label": "1"
-  }
- ],
+ "history": [],
  "log": [
   {
    "at": "12/22/2026, 4:40:48 PM",
@@ -255,6 +241,14 @@
    "who": "president_henry",
    "act": "Removed Emmet Dyker from old records (cycle 1)",
    "before": "[]",
+   "after": "[]",
+   "reason": "Old cycle records"
+  },
+  {
+   "at": "12/22/2026, 9:59:09 PM",
+   "who": "president_henry",
+   "act": "Removed Emmett Dyker from old records (cycle 1)",
+   "before": "[{\"manual\":true,\"cycle\":-1,\"by\":\"Entered by president_henry\",\"pct\":\"\",\"name\":\"Emmett Dyker\",\"id\":\"1115\",\"at\":\"October 1st 2025\",\"decision\":\"Approved\",\"void\":\"\",\"edited\":\"Edited by president_henry\",\"label\":\"1\"}]",
    "after": "[]",
    "reason": "Old cycle records"
   }
